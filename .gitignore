@@ -424,3 +424,23 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build outputs
+bin/
+obj/
+artifacts/
+
+# Postman local data
+.postman/
+
+# Application settings and secrets
+appsettings*.json
+!appsettings.example.json
+
+# User-specific files
+*.user

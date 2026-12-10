@@ -1,0 +1,41 @@
+@CarManagementAPI_HostAddress = http://localhost:5025
+
+### Get all Cars
+GET http://localhost:5025/api/cars
+accept: application/json
+
+### Get a carbyid
+GET http://localhost:5025/api/cars/8
+Accept: application/json
+
+### create a new car
+POST http://localhost:5025/api/cars
+Content-Type: application/json
+{
+  "make": "Ford",
+  "model": "Mustang",
+  "year": 2024,
+  "price": 600000,
+  "mileage": 25500,
+  "color": "White"
+}
+
+### update a carbyid
+PUT http://localhost:5025/api/cars/8
+Content-Type: application/json
+
+ {
+   
+    "make": "Mercedes-Benz",
+    "model": "E-Class",
+    "year": 2016,
+    "price": 50000,
+    "mileage": 15000,
+    "color": "Black"
+  }
+
+  
+
+
+### delete a carbyid
+DELETE http://localhost:5025/api/cars/7
